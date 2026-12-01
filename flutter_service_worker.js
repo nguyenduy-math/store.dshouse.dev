@@ -3,11 +3,11 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "f0786a030720dc777592a1ef01e96a15",
+const RESOURCES = {"flutter_bootstrap.js": "75b5a3a560c4185cc2e1257f433fac7c",
 "version.json": "3bd33eeb080c8a347d7b1322c7aec8ba",
 "index.html": "3adb7ae52edf215be926b205dbbd42cf",
 "/": "3adb7ae52edf215be926b205dbbd42cf",
-"main.dart.js": "fd078d4ca416e5273aea2974ff222e36",
+"main.dart.js": "65634caf2e683c8597ef0ab04cf72faa",
 "flutter.js": "83d881c1dbb6d6bcd6b42e274605b69c",
 "favicon.png": "bd1b3152079dc67f82b54ab01079c314",
 "icons/Icon-192.png": "12282d2548d44df0421700a9d217e9ce",
@@ -24,7 +24,7 @@ const RESOURCES = {"flutter_bootstrap.js": "f0786a030720dc777592a1ef01e96a15",
 "assets/packages/wakelock_plus/assets/no_sleep.js": "7748a45cd593f33280669b29c2c8919a",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
 "assets/AssetManifest.bin": "65256e8c3dfd5be68b608f0e84032a46",
-"assets/fonts/MaterialIcons-Regular.otf": "e0813bd74dc8e275ae59342dc7e0082f",
+"assets/fonts/MaterialIcons-Regular.otf": "9426fdce08245beb5ee8747968093169",
 "canvaskit/skwasm.js": "ea559890a088fe28b4ddf70e17e60052",
 "canvaskit/skwasm.js.symbols": "e72c79950c8a8483d826a7f0560573a1",
 "canvaskit/canvaskit.js.symbols": "bdcd3835edf8586b6d6edfce8749fb77",
