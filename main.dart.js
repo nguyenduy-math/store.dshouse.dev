@@ -44066,7 +44066,7 @@ cD1(a){return A.cqm(a.ag($.ne(),t.aq))},
 cFi(a){return new A.akR(a.ag($.ne(),t.aq))},
 cDR(a){var s=A.bQy()
 if(s==null)s=new A.xv(A.a([],t.Y))
-return new A.adS(s,"http://127.0.0.1:8080",a.ag($.ne(),t.aq).gkG())},
+return new A.adS(s,"https://livestream-backend-267508207671.asia-southeast1.run.app",a.ag($.ne(),t.aq).gkG())},
 cHl(a){return new A.ami()},
 cDQ(a){return new A.akP(a.ag($.ne(),t.aq))},
 cDP(a){return a.ag($.cgB(),t.Wf).bhW()},
