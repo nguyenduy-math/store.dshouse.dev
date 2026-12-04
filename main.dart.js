@@ -44310,7 +44310,7 @@ cGi(a){var s=A.aEI()
 if(s==null)s=new A.ud(A.a([],t.Y))
 return new A.aez(s,"https://livestream-backend-267508207671.asia-southeast1.run.app",a.ac($.ni(),t.aq).gkJ())},
 cC4(a){var s=A.aEI()
-return new A.aev(s==null?new A.ud(A.a([],t.Y)):s,"http://127.0.0.1:8080")},
+return new A.aev(s==null?new A.ud(A.a([],t.Y)):s,"https://assistant-backend-267508207671.asia-southeast1.run.app")},
 cC8(a){var s=$.cfu()
 return new A.alc(s)},
 cC7(a){var s=new A.Ww(A.bTw(!1))
