@@ -151232,7 +151232,7 @@ im(){return this.a.S7(new A.bfs(),new A.bft())},
 axA(a){var s=this
 s.b=""
 s.c=null
-return s.a.Sp(new A.bfr(!0,!0,!1,B.aji,0,!1,!1,null,null,"vi_VN",null),new A.bfu(s,a))},
+return s.a.Sp(new A.bfr(!0,!0,!1,B.aji,0,!1,!1,null,null,"vi-VN",null),new A.bfu(s,a))},
 bo(){var s=0,r=A.i(t.N),q,p=this,o
 var $async$bo=A.d(function(a,b){if(a===1)return A.e(b,r)
 while(true)switch(s){case 0:o=new A.af($.ah,t.fB)
