@@ -3,11 +3,11 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "cd9cb46673a536e1c924e491a6cd99b6",
+const RESOURCES = {"flutter_bootstrap.js": "a4d610f787a7ed7fa33a196acd619a08",
 "version.json": "d34c20a61a3579c604d848d20188646c",
 "index.html": "3adb7ae52edf215be926b205dbbd42cf",
 "/": "3adb7ae52edf215be926b205dbbd42cf",
-"main.dart.js": "994ace526aed5071945ca2349b55ec89",
+"main.dart.js": "c53425c6b24f8574594f16b311b4adef",
 "flutter.js": "83d881c1dbb6d6bcd6b42e274605b69c",
 "favicon.png": "bd1b3152079dc67f82b54ab01079c314",
 "icons/Icon-192.png": "12282d2548d44df0421700a9d217e9ce",
