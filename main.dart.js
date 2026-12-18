@@ -172294,28 +172294,28 @@ r=this.z
 if(s.mR(r))return""+B.d.fl(B.b.aU(r.fD(s).a,1000)/1000)
 if(s.mR(r.ii(7e5)))return"GO!"
 return null},
-bgZ(a,b,c,d){var s,r,q,p,o,n,m,l,k,j,i,h=this
-if(h.ay||h.fy)return
-s=h.r.$0()
-if(h.as===B.oQ&&!s.mR(h.z)){h.as=B.QR
-h.e.w=s}if(h.as!==B.QR){h.an()
-return}if(!s.mR(h.Q)){r=h.e
-q=r.d.d
-p=r.e.d
-if(q>p)o=h.b
-else o=p>q?h.c:null
-h.Cg("timeout",o,!0)
-return}r=h.e
-n=r.w
-if(s.fD(n==null?s:n).a>1e7){h.Cg("disconnect",h.b,!0)
-return}m=r.aBJ(a,b,c,d,s)
-for(l=m.length,k=h.b,j=0;j<m.length;m.length===l||(0,A.K)(m),++j){i=m[j]
-h.a2q(i)
-if(i.a==="brick.destroyed"&&J.m(i.b.h(0,"destroyed_by"),k))h.bok(A.S(i.b.h(0,"product_id")))}l=r.d
-if(l.d<=0){h.Cg("ko",h.c,!0)
-return}if(r.e.d<=0){h.Cg("ko",k,!0)
-return}if((h.fx+=a)>=0.08333333333333333){h.fx=0
-h.a2q(new A.l6("tank.state",A.F(["duel_id",r.a,"colleague_id",r.b,"seq",++r.as,"ts",s.a,"x",l.a,"y",l.b,"body_angle",l.c,"vx",0,"vy",0],t.N,t.z)))}h.an()},
+bgZ(a,b,c,d){var s,r,q,p,o,n,m,l,k,j,i,h,g=this
+if(g.ay||g.fy)return
+r=g.r.$0()
+if(g.as===B.oQ&&!r.mR(g.z)){g.as=B.QR
+g.e.w=r}if(g.as!==B.QR){g.an()
+return}if(!r.mR(g.Q)){q=g.e
+p=q.d.d
+o=q.e.d
+if(p>o)n=g.b
+else n=o>p?g.c:null
+g.Cg("timeout",n,!0)
+return}q=g.e
+m=q.w
+if(r.fD(m==null?r:m).a>1e7){g.Cg("disconnect",g.b,!0)
+return}l=q.aBJ(a,b,c,d,r)
+for(k=l.length,j=g.b,i=0;i<l.length;l.length===k||(0,A.K)(l),++i){s=l[i]
+g.a2q(s)
+if(s.a==="brick.destroyed"&&J.m(s.b.h(0,"destroyed_by"),j))try{g.bok(A.S(s.b.h(0,"product_id")))}catch(h){}}k=q.d
+if(k.d<=0){g.Cg("ko",g.c,!0)
+return}if(q.e.d<=0){g.Cg("ko",j,!0)
+return}if((g.fx+=a)>=0.08333333333333333){g.fx=0
+g.a2q(new A.l6("tank.state",A.F(["duel_id",q.a,"colleague_id",q.b,"seq",++q.as,"ts",r.a,"x",k.a,"y",k.b,"body_angle",k.c,"vx",0,"vy",0],t.N,t.z)))}g.an()},
 bok(a){var s,r=this,q=r.y.h(0,a)
 if(q==null)return
 s=r.db
@@ -172382,7 +172382,7 @@ case"tank.hit":q=A.S(r.h(0,l))
 p=A.S(r.h(0,"target_id"))
 n.e.bbh(q,B.d.A(A.bx(r.h(0,"hp_left"))),s,p)
 break
-case"brick.destroyed":n.e.bbf(A.S(r.h(0,"brick_id")))
+case"brick.destroyed":n.e.bbf(A.S(r.h(0,"brick_id")),s)
 break
 case"duel.end":q=A.a7(r.h(0,"reason"))
 if(q==null)q="disconnect"
@@ -172468,7 +172468,9 @@ s.B(0,a)
 for(s=o.r,r=s.length,q=0;q<r;++q){p=s[q]
 if(p.a===a)p.r=!0}B.c.jv(s,new A.bo8())
 if(d===o.c)o.e.d=b},
-bbf(a){var s=this.ch
+bbf(a,b){var s
+this.w=b
+s=this.ch
 if(s.q(0,a))return
 s.B(0,a)
 B.c.jv(this.f,new A.bo6(a))}}
