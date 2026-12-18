@@ -3,11 +3,11 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "40567bdf5b0cc53160c6f27f708e114c",
+const RESOURCES = {"flutter_bootstrap.js": "27c256a64ef9ee8bb6982983b1a02c43",
 "version.json": "d34c20a61a3579c604d848d20188646c",
 "index.html": "3adb7ae52edf215be926b205dbbd42cf",
 "/": "3adb7ae52edf215be926b205dbbd42cf",
-"main.dart.js": "9b712b2cb2b656bf354a3fa4ad5d87d2",
+"main.dart.js": "81d7c815d038c3cd92d88be13741d354",
 "flutter.js": "83d881c1dbb6d6bcd6b42e274605b69c",
 "favicon.png": "bd1b3152079dc67f82b54ab01079c314",
 "icons/Icon-192.png": "12282d2548d44df0421700a9d217e9ce",
@@ -24,7 +24,7 @@ const RESOURCES = {"flutter_bootstrap.js": "40567bdf5b0cc53160c6f27f708e114c",
 "assets/packages/wakelock_plus/assets/no_sleep.js": "7748a45cd593f33280669b29c2c8919a",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
 "assets/AssetManifest.bin": "e3a2ead61fcf637027c7574705fe2cb1",
-"assets/fonts/MaterialIcons-Regular.otf": "d84c079f8882cd62531ae7e1a3154e1f",
+"assets/fonts/MaterialIcons-Regular.otf": "803627207928bbeb720ceb31a3b33892",
 "assets/assets/images/christmas_hero.jpg": "0a2be6ef7c740291d4c7ae4d141bff7b",
 "canvaskit/skwasm.js": "ea559890a088fe28b4ddf70e17e60052",
 "canvaskit/skwasm.js.symbols": "e72c79950c8a8483d826a7f0560573a1",
