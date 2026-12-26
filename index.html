@@ -16,6 +16,10 @@
   -->
   <base href="/">
 
+  <!-- The 3D Pet scene (web/pet/) imports Three.js as `three`. Must come before
+       any module script (3d-cute-pets shared-contract.md). -->
+  <script type="importmap">{"imports":{"three":"./pet/vendor/three.module.min.js"}}</script>
+
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Office Snack & Coffee">
