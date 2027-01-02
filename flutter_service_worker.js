@@ -3,11 +3,11 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "0b2bd30282b01a1b98ee717690f3a9f0",
-"version.json": "d34c20a61a3579c604d848d20188646c",
+const RESOURCES = {"flutter_bootstrap.js": "5e5ed23d5d6cc8a1de89552202891d30",
+"version.json": "fa4f1313f25c93412d5c6730e5a008de",
 "index.html": "6fed888b85b93c69ecf82d3c445161e9",
 "/": "6fed888b85b93c69ecf82d3c445161e9",
-"main.dart.js": "47d9927d68f0e29a8e860166bcb1ac5b",
+"main.dart.js": "ffff6b42b850b39c75f80594a2225015",
 "flutter.js": "83d881c1dbb6d6bcd6b42e274605b69c",
 "favicon.png": "bd1b3152079dc67f82b54ab01079c314",
 "pet/js/glb.js": "477cc1f43e9b88556b95dc4d4f2f9bad",
@@ -40,7 +40,7 @@ const RESOURCES = {"flutter_bootstrap.js": "0b2bd30282b01a1b98ee717690f3a9f0",
 "assets/packages/wakelock_plus/assets/no_sleep.js": "7748a45cd593f33280669b29c2c8919a",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
 "assets/AssetManifest.bin": "ab5051ad04e0b59fc3266d7600a73b6e",
-"assets/fonts/MaterialIcons-Regular.otf": "ccae2be6faed51af00439317520030a9",
+"assets/fonts/MaterialIcons-Regular.otf": "409513f554665237e6d4462d9324eda0",
 "assets/assets/images/christmas_hero.jpg": "0a2be6ef7c740291d4c7ae4d141bff7b",
 "assets/assets/images/tank_duel_lobby_bg.jpg": "099f96189e9ffa668b912e96248b4f60",
 "assets/assets/bee_shooter/ui/wash_wave_light.png": "72924252d7988ae5f9fccb0d54cbe85c",
